@@ -1,0 +1,15 @@
+{
+  "name": "Trip Tracker",
+  "short_name": "Trip Tracker",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "icons": [
+    {
+      "src": "https://www.gstatic.com/images/branding/product/2x/sheets_2020q4_48dp.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
